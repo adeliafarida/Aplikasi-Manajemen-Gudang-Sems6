@@ -1,0 +1,20 @@
+﻿ManajemenGudang
+
+
+winexe
+C#
+.cs
+C:\MATKUL KONTRUKSI\DJAWA\ManajemenGudang\obj\Debug\net8.0-windows\
+ManajemenGudang
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP
+C:\MATKUL KONTRUKSI\DJAWA\ManajemenGudang\App.xaml
+6157833806
+
+341156371194
+2171398064913
+MainWindow.xaml;Views\AdminDashboardView.xaml;Views\LoginView.xaml;Views\RegisterView.xaml;Views\RiwayatBarangView.xaml;Views\TambahBarangView.xaml;
+
+True
+

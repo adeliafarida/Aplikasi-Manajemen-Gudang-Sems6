@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\viewmodels\\riwayatbarangviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:viewmodels\\riwayatbarangviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\views\\riwayatbarangview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:views\\riwayatbarangview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\models\\barang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:models\\barang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\converters\\notnulltobooleanconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:converters\\notnulltobooleanconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\migrations\\20250616174842_manajemengudang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:migrations\\20250616174842_manajemengudang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\views\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:views\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\views\\admindashboardview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:views\\admindashboardview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\views\\tambahbarangview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:views\\tambahbarangview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|c:\\matkul kontruksi\\djawa\\manajemengudang\\views\\registerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C65E76D1-3A93-4435-8C74-346C17AF76BC}|ManajemenGudang.csproj|solutionrelative:views\\registerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RiwayatBarangViewModel.cs",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\ViewModels\\RiwayatBarangViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RiwayatBarangViewModel.cs",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\ViewModels\\RiwayatBarangViewModel.cs",
+              "RelativeToolTip": "ViewModels\\RiwayatBarangViewModel.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:53:38.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:56:38.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Barang.cs",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Models\\Barang.cs",
+              "RelativeDocumentMoniker": "Models\\Barang.cs",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Models\\Barang.cs",
+              "RelativeToolTip": "Models\\Barang.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:58:00.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:58:04.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RiwayatBarangView.xaml",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\RiwayatBarangView.xaml",
+              "RelativeDocumentMoniker": "Views\\RiwayatBarangView.xaml",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\RiwayatBarangView.xaml",
+              "RelativeToolTip": "Views\\RiwayatBarangView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-16T21:20:05.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotNullToBooleanConverter.cs",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Converters\\NotNullToBooleanConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\NotNullToBooleanConverter.cs",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Converters\\NotNullToBooleanConverter.cs",
+              "RelativeToolTip": "Converters\\NotNullToBooleanConverter.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:56:34.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:56:29.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250616174842_ManajemenGudang.Designer.cs",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Migrations\\20250616174842_ManajemenGudang.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250616174842_ManajemenGudang.Designer.cs",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Migrations\\20250616174842_ManajemenGudang.Designer.cs",
+              "RelativeToolTip": "Migrations\\20250616174842_ManajemenGudang.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:56:17.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginView.xaml.cs",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\LoginView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LoginView.xaml.cs",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\LoginView.xaml.cs",
+              "RelativeToolTip": "Views\\LoginView.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwBQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T03:07:19.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminDashboardView.xaml",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\AdminDashboardView.xaml",
+              "RelativeDocumentMoniker": "Views\\AdminDashboardView.xaml",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\AdminDashboardView.xaml",
+              "RelativeToolTip": "Views\\AdminDashboardView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-16T23:59:06.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TambahBarangView.xaml",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\TambahBarangView.xaml",
+              "RelativeDocumentMoniker": "Views\\TambahBarangView.xaml",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\TambahBarangView.xaml",
+              "RelativeToolTip": "Views\\TambahBarangView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-16T19:32:18.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterView.xaml",
+              "DocumentMoniker": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\RegisterView.xaml",
+              "RelativeDocumentMoniker": "Views\\RegisterView.xaml",
+              "ToolTip": "C:\\MATKUL KONTRUKSI\\DJAWA\\ManajemenGudang\\Views\\RegisterView.xaml",
+              "RelativeToolTip": "Views\\RegisterView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-16T20:04:18.771Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 43,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
